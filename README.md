@@ -9,6 +9,7 @@ Desarrollador web en Pasto, Colombia, con cerca de 10 años en la Universidad de
 | **Doroti** | Archivo documental institucional con apoyo de IA | PHP, JavaScript, MySQL, Google Gemini API |
 | **Certificados PDF masivos** | Genera y entrega certificados automáticamente; redujo el tiempo de entrega en un 90 % | PHP, FPDF, MySQL |
 | **Asistencia a congresos** | Registro de participantes y control de asistencia | PHP, MySQL, JavaScript |
+| **RetroGame** | Sitio de juegos en línea: https://retrogame.duckdns.org | PHP |
 | **Sitios WordPress** | Sitios institucionales responsivos | WordPress, Elementor, Gutenberg |
 
 ## Habilidades
