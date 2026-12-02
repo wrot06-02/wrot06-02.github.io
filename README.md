@@ -12,8 +12,17 @@ Desarrollador web en Pasto, Colombia, con cerca de 10 años en la Universidad de
 | **RetroGame** | Sitio de juegos en línea: https://retrogame.duckdns.org | PHP |
 | **Sitios WordPress** | Sitios institucionales responsivos | WordPress, Elementor, Gutenberg |
 
+## Extensiones de Chrome publicadas (Chrome Web Store)
+
+| Extensión | Qué hace | Usuarios |
+|---|---|---|
+| [Voz a Texto – Transcriptor de Audio y Micrófono](https://chromewebstore.google.com/detail/voz-a-texto-transcriptor/fnbmhkobcniacnaolpcnlmmohooclkbe) | Transcribe micrófono y archivos de audio con IA (Gemini, Whisper, Groq, OpenAI) | 69 (3,7 ★) |
+| [Simple Picker](https://chromewebstore.google.com/detail/simple-picker/aaikdbojgpflhcmnfcfjcdpnjaiddpcg) | Selector de colores que copia en HEX | 7 (5 ★) |
+| [QuickFill – Form Autofill](https://chromewebstore.google.com/detail/gmiiagpeddnadnhifghecmmdpdcnpjaf) | Autocompleta formularios en un clic; datos cifrados localmente | v2.0.0 |
+| [Simple Password Generator](https://chromewebstore.google.com/detail/popoanohjkcnnkplnfegmccdcbbklgab) | Generador de contraseñas seguras configurable | 7 |
+
 ## Habilidades
-PHP · MySQL · JavaScript · HTML/CSS · WordPress (Elementor, Gutenberg) · Linux · Python básico
+PHP · MySQL · JavaScript · Extensiones de Chrome · HTML/CSS · WordPress (Elementor, Gutenberg) · Linux · Python básico
 
 ## Formación
 - Maestría en Docencia Universitaria – Universidad de Nariño (en curso)
